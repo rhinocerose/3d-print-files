@@ -6670,7 +6670,9 @@
     "url": "https://makerworld.com/en/models/1858662-25-corebench-template-hole"
   },
   "tools/woodworking/workbench/Flip+Stop+2040+T+Profile_stls": {
-    "source": "makerworld"
+    "id": "2451548",
+    "source": "makerworld",
+    "url": "https://makerworld.com/en/models/2451548-flip-stop-for-2040-profile-print-in-place-hinge"
   },
   "tools/woodworking/workbench/Sawhorse-master": {
     "source": "unknown"
